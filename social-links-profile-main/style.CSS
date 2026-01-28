@@ -1,0 +1,45 @@
+body{
+    margin: 100px;
+    height: 200px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    font-family: sans-serif;
+}
+.profile{
+width: 350px; 
+background-color: hsl(0, 0%, 12%);
+border: none;
+border-radius: 15px;
+text-align:center;
+padding: 40px;
+margin: auto;
+
+}
+img{
+    border-radius: 90px;
+    width: 110px;
+}
+h1{
+    color: white;
+}
+.place{
+    color: hsl(75, 94%, 57%) ;
+}
+.bottom strong{
+    padding: 25px;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    background: hsl(0, 0%, 20%);
+    border-radius: 10px;
+    color: white;
+}
+.bottom>strong:hover{
+    background:hsl(75, 94%, 57%) ;
+    color:hsl(0, 0%, 8%) ;
+    cursor:pointer;
+}
+p{
+    color: white;
+}
